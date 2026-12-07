@@ -2,6 +2,30 @@
 title: News
 permalink: /news/
 ---
+## November 2026 - Two Months, New Perspectives, Real Progress
+<img src="/images/Binayak.jfif"/>
+
+During October and November, our EvPres team had the pleasure of welcoming **Binayak Adhikari**, an **IAESTE** intern and Master's student in Computer Science.
+
+Although structural engineering and structural health monitoring were new fields for him, he quickly immersed himself in the topic, explored the problem in considerable depth, and brought a fresh perspective to our research.
+
+His curiosity, enthusiasm, and willingness to take on a challenging problem made him a valuable addition to the team. In a relatively short time, his work helped us make significant progress and move several aspects of our research forward.
+
+We are grateful for his contribution, commitment, and the time he spent with us.
+
+Thank you, **Binayak**, for being part of EvPres! We wish you all the best in your studies and future career. We hope this experience was as valuable for you as it was for us!
+
+## October 2026 - Putting the Tendons to the Test
+<img src="/images/IMG_8179.JPEG"/>
+
+Before we can understand how prestress influences the behaviour of a structure, we first need to understand what is happening inside the tendon itself.
+
+During our experimental work, we tested prestressing cables in the laboratory to investigate their behaviour and to better understand the properties that are important for our numerical models.
+
+Small-scale tests like these may not look spectacular, but they provide important pieces of the puzzle for the larger EvPres research.
+
+Sometimes, understanding a bridge starts with testing a single cable.
+
 ## September 2026 - Research Is Not All About Research!
  <img src="/images/sport.JPG"/>
 

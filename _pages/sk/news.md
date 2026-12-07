@@ -4,6 +4,30 @@ permalink: /news/
 lang: sk
 ---
 
+## November 2026 - Dva mesiace, nové perspektívy a skutočný pokrok
+<img src="/images/Binayak.jfif"/>
+
+V priebehu októbra a novembra sme mali v tíme EvPres radosť privítať **Binayaka Adhikariho**, stážistu programu **IAESTE** a študenta inžinierskeho štúdia v odbore informatika.
+
+Hoci stavebné inžinierstvo a monitorovanie technického stavu konštrukcií boli pre neho novými oblasťami, veľmi rýchlo sa do problematiky ponoril, v krátkom čase ju podrobne naštudoval a priniesol do nášho výskumu nový pohľad.
+
+Jeho zvedavosť, nadšenie a ochota pustiť sa do náročného problému z neho urobili cennú súčasť nášho tímu. Za pomerne krátky čas nám svojou prácou pomohol dosiahnuť výrazný pokrok a posunúť viaceré oblasti nášho výskumu vpred.
+
+Sme vďační za jeho prínos, nasadenie a čas, ktorý s nami strávil.
+
+Ďakujeme, **Binayak**, že si bol súčasťou tímu EvPres! Prajeme Ti veľa úspechov v štúdiu aj v ďalšej kariére. Veríme, že táto skúsenosť bola pre teba rovnako prínosná, ako bola tvoja prítomnosť prínosom pre nás!
+
+## Október 2026 - Keď dávame predpínacím lanám zabrať
+<img src="/images/IMG_8179.JPEG"/>
+
+Ak chceme pochopiť, ako predpätie ovplyvňuje správanie konštrukcie, musíme najskôr porozumieť tomu, čo sa deje v samotnom predpínacom lane.
+
+V rámci našich experimentálnych skúšok sme v laboratóriu testovali predpínacie laná, aby sme preskúmali ich správanie a lepšie pochopili vlastnosti dôležité pre naše numerické modely.
+
+Takéto skúšky menšieho rozsahu možno na prvý pohľad nepôsobia nijako výnimočne, no predstavujú dôležité dieliky skladačky v rámci širšieho výskumu projektu EvPres.
+
+Niekedy sa pochopenie mosta začína skúšaním jediného lana.
+
 ## September 2026 - Výskum nie je len o výskume!
  <img src="/images/sport.JPG"/>
 
